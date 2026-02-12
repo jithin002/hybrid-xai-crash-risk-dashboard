@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.git
+models/
+mlflow_db/
+mlflow_artifacts/
+.vscode/
+.DS_Store
